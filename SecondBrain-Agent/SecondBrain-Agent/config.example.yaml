@@ -1,0 +1,11 @@
+llm:
+  provider: openai_compatible
+  model: gpt-4o-mini
+  api_key_env: OPENAI_API_KEY
+  base_url: null
+storage:
+  index_path: .secondbrain/index.json
+  output_dir: output/cards
+runtime:
+  log_level: INFO
+  max_context_chunks: 6
